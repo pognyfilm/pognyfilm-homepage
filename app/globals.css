@@ -11517,3 +11517,8 @@ body.report-modal-open {
     scroll-margin-top: 126px;
   }
 }
+
+/* 추천 결과 하단 버튼 가운데 정렬 */
+.film-finder .finder-result .result-actions {
+  justify-content: center;
+}

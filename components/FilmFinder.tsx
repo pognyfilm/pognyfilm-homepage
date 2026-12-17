@@ -340,7 +340,8 @@ export default function FilmFinder() {
             </div>
 
             <p className="finder-disclaimer">
-              본 결과는 고객님이 선택한 조건을 바탕으로 한 추천 결과입니다. 실제 유리 종류와 현장 환경에 따라 최종 제품은 방문 실측 후 달라질 수 있습니다.
+              본 결과는 고객님이 선택한 조건을 바탕으로 한 추천 결과입니다.<br />
+              실제 유리 종류와 현장 환경에 따라 최종 제품은 방문 실측 후 달라질 수 있습니다.
             </p>
 
             <div className="finder-actions result-actions">
