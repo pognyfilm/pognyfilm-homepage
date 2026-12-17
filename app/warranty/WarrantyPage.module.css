@@ -41,7 +41,7 @@
   height: 100%;
   color: #f5f1eb;
   font-size: 15px;
-  font-weight: 850;
+  font-weight: 700;
   text-decoration: none;
   transition: color 160ms ease;
 }
@@ -77,7 +77,7 @@
 
 .headerCall span {
   font-size: 11px;
-  font-weight: 750;
+  font-weight: 600;
   letter-spacing: 0.04em;
 }
 
@@ -109,7 +109,7 @@
   margin: 0 0 10px;
   color: #a47a45;
   font-size: 12px;
-  font-weight: 900;
+  font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
 }
@@ -119,7 +119,7 @@
   margin-bottom: 13px;
   color: #1768d6;
   font-size: clamp(22px, 2.4vw, 32px);
-  font-weight: 950;
+  font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.025em;
 }
@@ -175,7 +175,7 @@
   color: #1768d6;
   background: #edf5ff;
   font-size: 11px;
-  font-weight: 950;
+  font-weight: 700;
 }
 
 .trustStrip strong {
@@ -209,7 +209,7 @@
   min-width: 0;
   color: #253c58;
   font-size: 14px;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .field input {
@@ -239,7 +239,7 @@
   background: linear-gradient(135deg, #1469d8, #004cae);
   color: #fff;
   font-size: 16px;
-  font-weight: 900;
+  font-weight: 700;
   cursor: pointer;
   box-shadow: 0 12px 28px rgba(23, 105, 194, 0.23);
   transition: transform 160ms ease, background 160ms ease, box-shadow 160ms ease;
@@ -261,7 +261,7 @@
   margin: 18px 0 0;
   color: #c53737;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1.55;
   text-align: center;
 }
@@ -287,7 +287,7 @@
 .resultHead span {
   color: #1768d6;
   font-size: 12px;
-  font-weight: 900;
+  font-weight: 700;
   letter-spacing: 0.12em;
 }
 
@@ -308,7 +308,7 @@
   background: #1768d6;
   color: #fff;
   font-size: 14px;
-  font-weight: 900;
+  font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -343,13 +343,13 @@
   background: #f4f7fb;
   color: #66768a;
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .details dd {
   color: #172d47;
   font-size: 14px;
-  font-weight: 750;
+  font-weight: 500;
   overflow-wrap: anywhere;
 }
 
@@ -383,7 +383,7 @@
   margin: 0 0 10px;
   color: #a47a45;
   font-size: 12px;
-  font-weight: 950;
+  font-weight: 700;
   letter-spacing: 0.16em;
 }
 
@@ -444,7 +444,7 @@
   color: #a7773f;
   background: #fff9f1;
   font-size: 18px;
-  font-weight: 950;
+  font-weight: 700;
 }
 
 .valueCard h3 {
@@ -483,7 +483,7 @@
 .steps li > span {
   color: #d9b48a;
   font-size: 28px;
-  font-weight: 950;
+  font-weight: 700;
 }
 
 .steps h3 {
@@ -517,7 +517,7 @@
   margin: 0 0 8px;
   color: #1768d6;
   font-size: 12px;
-  font-weight: 950;
+  font-weight: 700;
   letter-spacing: 0.12em;
 }
 
@@ -550,7 +550,7 @@
   color: #fff;
   background: #1768d6;
   font-size: 14px;
-  font-weight: 900;
+  font-weight: 700;
   text-decoration: none;
 }
 
@@ -595,7 +595,7 @@
   margin: 0 0 10px;
   color: #d9b48a;
   font-size: 11px;
-  font-weight: 950;
+  font-weight: 700;
   letter-spacing: 0.16em;
 }
 
@@ -657,7 +657,7 @@
   color: #fff;
   font: inherit;
   font-size: 14px;
-  font-weight: 850;
+  font-weight: 700;
   text-decoration: none;
   cursor: pointer;
 }
@@ -695,7 +695,7 @@
 .documentTitle span {
   color: #1768d6;
   font-size: 12px;
-  font-weight: 900;
+  font-weight: 700;
   letter-spacing: 0.14em;
 }
 
@@ -724,7 +724,7 @@
 .documentNumber span {
   color: #60748d;
   font-size: 12px;
-  font-weight: 850;
+  font-weight: 600;
   letter-spacing: 0.08em;
 }
 
@@ -762,13 +762,13 @@
   background: #f3f6f9;
   color: #52677f;
   font-size: 13px;
-  font-weight: 850;
+  font-weight: 600;
 }
 
 .documentDetails dd {
   color: #152c45;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .documentFooter {
@@ -801,7 +801,7 @@
   border-radius: 50%;
   color: #1768d6;
   font-size: 12px;
-  font-weight: 900;
+  font-weight: 700;
   text-align: center;
 }
 
@@ -824,7 +824,7 @@
 
 .invalid a {
   color: #1768d6;
-  font-weight: 800;
+  font-weight: 700;
 }
 
 @media (min-width: 768px) and (max-width: 1024px) {
@@ -1242,7 +1242,7 @@
 .currentLink {
   position: relative;
   font-size: 15px !important;
-  font-weight: 900 !important;
+  font-weight: 700 !important;
 }
 
 .currentLink::after {
@@ -1353,7 +1353,7 @@
   margin-bottom: 11px;
   color: #d9b48a;
   font-size: 10px;
-  font-weight: 900;
+  font-weight: 700;
   letter-spacing: 0.2em;
 }
 
@@ -1361,7 +1361,7 @@
   margin: 0 0 16px;
   color: #72b7ff;
   font-size: 20px;
-  font-weight: 950;
+  font-weight: 700;
   letter-spacing: -0.02em;
 }
 
@@ -1408,7 +1408,7 @@
   color: #82c0ff;
   background: rgba(54, 135, 222, 0.12);
   font-size: 9px;
-  font-weight: 950;
+  font-weight: 700;
 }
 
 .heroTrust strong {
@@ -1474,7 +1474,7 @@
 .certificate header span {
   color: #9a6c38;
   font-size: 11px;
-  font-weight: 950;
+  font-weight: 700;
   letter-spacing: 0.08em;
 }
 
@@ -1483,7 +1483,7 @@
   margin: 54px 0 5px;
   color: #9a6c38;
   font-size: 9px;
-  font-weight: 900;
+  font-weight: 700;
   letter-spacing: 0.18em;
 }
 
@@ -1521,7 +1521,7 @@
 .certificate dd {
   margin: 0;
   font-size: 8px;
-  font-weight: 850;
+  font-weight: 600;
 }
 
 .certificate dt {
@@ -1566,7 +1566,7 @@
   margin: 0 0 6px;
   color: #a47740;
   font-size: 10px;
-  font-weight: 950;
+  font-weight: 700;
   letter-spacing: 0.15em;
 }
 
@@ -1729,7 +1729,7 @@
   margin: 0 0 9px;
   color: #a47740;
   font-size: 10px;
-  font-weight: 950;
+  font-weight: 700;
   letter-spacing: 0.16em;
 }
 
@@ -1784,7 +1784,7 @@
   margin-top: 24px;
   color: #fff;
   font-size: 34px;
-  font-weight: 950;
+  font-weight: 800;
   letter-spacing: -0.03em;
   text-decoration: none;
 }
@@ -1814,7 +1814,7 @@
   padding: 0 22px;
   border-radius: 8px;
   font-size: 13px;
-  font-weight: 900;
+  font-weight: 700;
   text-decoration: none;
 }
 
@@ -1872,7 +1872,7 @@
   margin-top: 6px;
   color: #d9b48a;
   font-size: 11px;
-  font-weight: 750;
+  font-weight: 600;
   white-space: nowrap;
 }
 
@@ -1897,7 +1897,7 @@
   padding: 0 18px;
   border-radius: 9px;
   font-size: 13px;
-  font-weight: 900;
+  font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -2271,7 +2271,7 @@
   overflow-x: clip;
   color: #10233e;
   background: #fbfcfe;
-  font-family: var(--font-pretendard), "Pretendard", "Noto Sans KR", sans-serif;
+  font-family: var(--font-pretendard), "Pretendard Variable", "Pretendard", "Noto Sans KR", sans-serif;
 }
 
 .systemHeader {
@@ -2328,7 +2328,7 @@
   height: 100%;
   color: #fff;
   font-size: 18px;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1;
   white-space: nowrap;
   text-decoration: none;
@@ -2386,7 +2386,7 @@
 .phoneCopy strong {
   color: #fff;
   font-size: 20px;
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.05;
   letter-spacing: -0.01em;
 }
@@ -2428,7 +2428,7 @@
   color: #38638e;
   background: #f7faff;
   font-size: 11px;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.14em;
 }
 
@@ -2446,7 +2446,7 @@
   margin-bottom: 6px;
   color: #146fe8;
   font-size: 0.48em;
-  font-weight: 750;
+  font-weight: 600;
   letter-spacing: -0.015em;
 }
 
@@ -2485,7 +2485,7 @@
   margin: 0;
   color: #10233e;
   font-size: 23px;
-  font-weight: 750;
+  font-weight: 600;
   letter-spacing: -0.025em;
 }
 
@@ -2495,7 +2495,7 @@
   gap: 7px;
   color: #607188;
   font-size: 13px;
-  font-weight: 650;
+  font-weight: 600;
 }
 
 .secureLookup > span {
@@ -2535,7 +2535,7 @@
 .field > span {
   color: #31445e;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .field input {
@@ -2575,7 +2575,7 @@
   background: #102b4d;
   font: inherit;
   font-size: 16px;
-  font-weight: 750;
+  font-weight: 600;
   cursor: pointer;
   transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
 }
@@ -2609,7 +2609,7 @@
   margin: 12px 0 0;
   color: #c84444;
   font-size: 14px;
-  font-weight: 650;
+  font-weight: 500;
   line-height: 1.55;
   text-align: center;
 }
@@ -2643,7 +2643,7 @@
   gap: 8px;
   color: #16744b;
   font-size: 13px;
-  font-weight: 750;
+  font-weight: 600;
 }
 
 .verifiedStatus > span {
@@ -2675,7 +2675,7 @@
   padding: 0 18px;
   border-radius: 10px;
   font-size: 14px;
-  font-weight: 750;
+  font-weight: 600;
   text-decoration: none;
 }
 
@@ -2722,7 +2722,7 @@
   overflow-wrap: anywhere;
   color: #10233e;
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .preview {
@@ -2754,7 +2754,7 @@
 .principlesHeader > span {
   color: #146fe8;
   font-size: 11px;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.14em;
 }
 
@@ -2849,7 +2849,7 @@
   color: #146fe8;
   background: #f3f8fe;
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1;
   content: counter(warranty-principle, decimal-leading-zero);
 }
@@ -2862,7 +2862,7 @@
 .principlesList h3 {
   color: #18314f;
   font-size: 20px;
-  font-weight: 780;
+  font-weight: 600;
   line-height: 1.4;
 }
 
@@ -2894,7 +2894,7 @@
   border-radius: 50%;
   color: #146fe8;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .infoBox h2 {
@@ -2955,7 +2955,7 @@
 .supportBar h2 {
   color: #fff;
   font-size: 24px;
-  font-weight: 760;
+  font-weight: 600;
   line-height: 1.3;
   letter-spacing: -0.025em;
 }
@@ -2992,7 +2992,7 @@
 
 .supportActions .supportPhone strong {
   font-size: 21px;
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.05;
   white-space: nowrap;
 }
@@ -3000,7 +3000,7 @@
 .supportActions .supportPhone span {
   color: #52677f;
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.1;
   white-space: nowrap;
 }
@@ -3017,7 +3017,7 @@
   color: #191919;
   background: #fee500;
   font-size: 18px;
-  font-weight: 800;
+  font-weight: 600;
   text-decoration: none;
   transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
 }
